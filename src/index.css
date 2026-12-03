@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #090b0e;
+    color: #f1f5f9;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.obs-overlay-mode,
+  html.obs-overlay-mode body {
+    background-color: transparent !important;
+    background: transparent !important;
+    overflow: hidden;
+  }
+}

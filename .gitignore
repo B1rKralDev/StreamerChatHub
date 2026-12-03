@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env*
+!.env.example
+.vscode/
+.idea/
+.aistudio/
+streamerchathub-config.json
+

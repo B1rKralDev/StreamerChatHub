@@ -1,0 +1,6 @@
+{
+  "name": "KickChatHub",
+  "description": "Kick ve YouTube canlı yayın sohbetlerini tek panelde toplayan ve OBS Browser Source üzerinden yayına yansıtan kontrol stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
